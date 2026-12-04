@@ -49,8 +49,14 @@ Verliezer: Rocktype
 
 Rocktype vonden wij het minst webby vanwege de beperkte interactie, minder duidelijke knoppen en problemen met toegankelijkheid.
 
+<img width="2896" height="2132" alt="IMG_4023" src="https://github.com/user-attachments/assets/7fcf220f-c5e5-40a7-b675-a4cb6ea17e56" />
+
+<img width="2996" height="2204" alt="IMG_4024" src="https://github.com/user-attachments/assets/15b0457f-d13d-43e0-8917-8aef1d8fca0e" />
+
+
 **Opdracht** – Inspiratie verzamelen
 Voor mijn visuele onderzoek heb ik 50 afbeeldingen en 10 inspiratielinks verzameld. Deze heb ik verwerkt in een HTML-presentatie met Remark.
+
 
 **Check-out**
 
@@ -218,6 +224,11 @@ Een grid geeft je een vaste structuur waarbinnen je verschillende elementen kunt
 3. Welk principe neem je mee in een laatste iteratie van je eigen Garden?
 
 Ik wil vooral letten op gelijkheid en witruimte. Mijn website heeft een vrij decoratieve stijl, waardoor het snel druk kan worden. Door dezelfde vormgeving te gebruiken voor mijn vensters en kaarten en voldoende ruimte tussen de onderdelen te houden, wil ik ervoor zorgen dat mijn website overzichtelijk blijft zonder dat de aesthetic verloren gaat.
+
+
+
+
+
 
 ### Practicums
 
