@@ -94,10 +94,16 @@ Mijn sfeerwoorden:
 **Opdracht** – Directe visuele vertaling
 Voor de eerste stap van mijn Visual research heb ik ongeveer 25 afbeeldingen verzameld en op een mirobord geplaatst. Ik heb gezocht naar afbeeldingen die direct aansluiten bij de sfeer die ik met mijn digital garden wil creeren.Door deze afbeeldingen naast elkaar te plaatsen kon ik beter herkennen welke visuele kenmerken steeds terugkwamen en waarom deze mij aanspraken.
 
+<img width="901" height="707" alt="Screenshot 2026-12-04 at 10 21 48" src="https://github.com/user-attachments/assets/6b8daf86-d682-4350-a60e-28e90e536aa4" />
+
+
 **Opdracht** – Abstracte vertaling
 In plaats van alleen naar letterlijke afbeeldingen van oude computers en websites te zoeken, heb ik gekeken naar de eigenschappen van de vormgeving zelf. Hierbij heb ik vooral gelet op kleurgebruik, typografie, contrast, patronen.
 
 Hierdoor kreeg ik meer ideeën over hoe ik de gewenste sfeer kan overbrengen zonder letterlijk een bestaande website na te maken.
+
+<img width="900" height="649" alt="Screenshot 2026-12-04 at 10 21 54" src="https://github.com/user-attachments/assets/ce4c6707-edfa-442f-b9e2-2fc2a6d669fb" />
+
 
 **Opdracht** – Uitgangspunten voor schetsen
 Vanuit mijn Visual Research heb ik vier visuele uitgangspunten opgesteld waarmee ik verder wil ontwerpen.
@@ -110,8 +116,15 @@ Vanuit mijn Visual Research heb ik vier visuele uitgangspunten opgesteld waarmee
 
 - Patronen en texturen -> Gebruikmaken van sierlijke patronen, glanzende effecten en decoratieve details.
 
+<img width="1246" height="662" alt="Screenshot 2026-12-04 at 10 22 01" src="https://github.com/user-attachments/assets/0bbb8738-67c8-4c37-9954-d98569fc6d27" />
+
+
+
 Crazy 8
 Tijdens de Crazy 8 heb ik acht verschillende ideeën geschetst voor mijn Digital Garden.
+
+<img width="2656" height="1712" alt="IMG_4149" src="https://github.com/user-attachments/assets/5c2cab08-ad8a-44e3-8944-5480a1ca9731" />
+
 
 **Check-out**
 
@@ -138,6 +151,9 @@ Ik heb geleerd dat ik niet zomaar een desktopontwerp kleiner kan maken, maar dat
 
 Mini-styleguide
 Vanuit mijn Visual Research en schetsen heb ik een eerste mini-styleguide gemaakt. Ik heb gekozen voor roze en bordeauxrood als belangrijkste kleuren. Deze kleuren sluiten aan bij mijn inspiratie en zorgen voor een combinatie van een romantische, donkere en nostalgische uitstraling.
+
+<img width="2992" height="2216" alt="IMG_4150" src="https://github.com/user-attachments/assets/9b75b0b6-f3b0-41cf-bccf-f5a4deffd4e8" />
+
 
 **Eerste HTML-structuur**
 Na het maken van mijn schetsen en mini-styleguide ben ik begonnen met het vertalen van mijn ontwerp naar HTML.
@@ -191,6 +207,8 @@ Samen met mijn groepje hebben we deelvragen opgesteld bij een hoofdvraag. Vervol
 - minmax(): een minimale en maximale grootte voor kolommen bepalen.
 
 - Media queries: de vormgeving aanpassen vanaf een bepaalde schermbreedte.
+
+  
 
 **Check out**
 
