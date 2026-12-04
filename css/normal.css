@@ -2,33 +2,80 @@
 * MARK: Fonts
 **************************/
 
-@import url("https://fonts.googleapis.com/css2?family=Manufacturing+Consent&family=Imperial+Script&family=Pixelify+Sans&family=VT323&display=swap");
+/* Ik laad mijn lettertypen lokaal met @font-face.
+   Hierdoor ben ik niet meer afhankelijk van Google Fonts.
+
+   WOFF2 zorgt voor kleinere bestanden en font-display: swap
+   zorgt ervoor dat de tekst zichtbaar blijft tijdens het laden. */
 
 @font-face {
-  font-family: "Comic Relief";
-  src: url(../fonts/ComicRelief-Regular.woff2);
+  font-family: "Manufacturing Consent";
+  src: url("../fonts/ManufacturingConsent-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pixelify Sans";
+  src: url("../fonts/PixelifySans-VariableFont_wght.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "VT323";
+  src: url("../fonts/VT323-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
 /**************************
 * MARK: Custom properties
 **************************/
-
+/* :root verwijst naar het hoogste element van mijn HTML-document.
+   Door mijn custom properties hier te plaatsen, kan ik deze
+   overal in mijn CSS gebruiken. */
 :root {
-  color-scheme: dark;
+  /* Mijn website ondersteunt zowel light als dark mode.
+     Standaard volgt de website de systeemvoorkeur van de bezoeker. */
+  color-scheme: light dark;
 
-  --background: #2b0d1d;
+  /* Mijn vaste kleuren die in beide thema's hetzelfde blijven. */
   --burgundy: #5a183b;
   --pink: #eca8cb;
   --light-pink: #f8dceb;
   --cream: #fff1f8;
+
+  /* Met light-dark() geef ik twee kleuren op.
+     De eerste kleur hoort bij light mode,
+     de tweede kleur hoort bij dark mode. */
+  --background: light-dark(#f8dceb, #2b0d1d);
+  --text-color: light-dark(#5a183b, #fff1f8);
+  --heading-color: light-dark(#5a183b, #eca8cb);
+  --window-background: light-dark(#fff1f8, #f8dceb);
+  --window-text: #2b0d1d;
+  --card-background: light-dark(#ffffff, #fff1f8);
+  --link-color: light-dark(#5a183b, #eca8cb);
+  --title-shadow: light-dark(#eca8cb, #5a183b);
+
+  /* De achtergrondafbeelding krijgt per thema
+     een andere transparante kleurlaag. */
+  --overlay: light-dark(rgba(248, 220, 235, 0.88), rgba(43, 13, 29, 0.4));
 }
 
 /**************************
 * MARK: Algemene Styling
 **************************/
+/* * selecteert alle HTML-elementen.
+   ::after en ::before selecteren ook de pseudo-elementen.
 
+   Met border-box worden padding en borders meegerekend
+   in de opgegeven breedte en hoogte van een element.
+   Hierdoor kan ik de afmetingen van mijn vensters beter bepalen
+   en voorkom ik onverwachte problemen met mijn layout. */
 *,
 *::after,
 *::before {
@@ -36,22 +83,33 @@
 }
 
 img {
-  max-width: 100%;
+  max-width: 100%; /* Zorgt ervoor dat afbeeldingen nooit breder worden
+     dan hun container. Dit voorkomt horizontaal scrollen
+     en draagt bij aan responsive design. */
 }
 
 body {
   font-family: "VT323", monospace;
-  font-size: 1.25rem;
+  font-size: 1.25rem; /* Rem is gebaseerd op de lettergrootte van het root-element. 1.25rem is meestal 20px bij een standaardgrootte van 16px.
+  Ik gebruik deze grootte voor een betere leesbaarheid. 
+  
+  Ik gebruik rem in plaats van px omdat mijn tekst dan kanmeegroeien met de lettergrootte instellingen van de bezoeker. 
+  Dit draagt bij aan de toegankelijkheid en leesbaarheid.
+  
+  Ik gebruik geen em omdat ik niet afhankelijk wil zijn van de lettergrootte van bovenliggende elementen. */
   line-height: 1.4;
   background-color: var(--background);
-  color: var(--cream);
+  color: var(--text-color);
   margin: 0;
   padding: 1rem;
-  min-height: 100vh;
+  min-height: 100vh; /* Zorgt ervoor dat mijn website minimaal de volledige
+     hoogte van het browservenster inneemt.
+     100vh staat voor 100% van de viewport height.
+     De pagina kan wel langer worden als er meer content is. */
 }
 
 a {
-  color: var(--pink);
+  color: var(--link-color);
 }
 
 /**************************
@@ -66,28 +124,40 @@ header {
 header h1 {
   font-family: "Manufacturing Consent", serif;
   font-weight: 400;
-  font-size: clamp(2.5rem, 8vw, 5rem);
-  color: var(--pink);
-  text-shadow: 3px 3px 0 var(--burgundy);
-  margin: 1rem 0 0;
-}
+  font-size: clamp(
+    2.5rem,
+    8vw,
+    5rem
+  ); /* Met clamp() maak ik mijn titel responsive zonder
+     hiervoor aparte media queries te hoeven schrijven.
 
-header h1 span {
-  font-family: system-ui, sans-serif;
-  font-size: 0.7em;
+     2.5rem = minimale lettergrootte.
+     8vw = 8% van de breedte van de viewport.
+     5rem = maximale lettergrootte.
+
+     Hierdoor schaalt mijn titel mee met het scherm,
+     zonder te klein of te groot te worden. */
+  color: var(--heading-color);
+  text-shadow: 3px 3px 0 var(--title-shadow);
+  margin: 1rem 0 0;
 }
 
 .subtitle {
   font-family: Georgia, serif;
   font-size: clamp(1.2rem, 3vw, 1.8rem);
   letter-spacing: 0.15em;
-  color: var(--pink);
+  color: var(--heading-color);
   margin: 0 0 1.5rem;
 }
 
 header nav ul {
+  /* Verwijdert de standaard opsommingstekens en
+     inspringing van de lijst, maar behoudt de HTML-structuur. */
   list-style: none;
   padding: 0;
+  /* Met Flexbox plaats ik mijn navigatie-items naast elkaar.
+     Justify-content centreert de items op de horizontale as.
+     Gap zorgt voor een gelijkmatige afstand tussen de items. */
   display: flex;
   justify-content: center;
   gap: 1.5rem;
@@ -107,7 +177,9 @@ footer {
 main {
   max-width: 30em;
   margin-inline: auto;
-  display: grid;
+  display: grid; /* Met CSS Grid organiseer ik mijn navigatiemenu en vensters
+     in een grid. Zonder extra kolominstellingen worden deze
+     standaard onder elkaar geplaatst.*/
   gap: 1.5rem;
 }
 
@@ -116,8 +188,8 @@ main {
 **************************/
 
 main > section {
-  background-color: var(--light-pink);
-  color: var(--background);
+  background-color: var(--window-background);
+  color: var(--window-text);
 
   border: 3px solid;
   border-top-color: var(--cream);
@@ -125,13 +197,20 @@ main > section {
   border-right-color: var(--burgundy);
   border-bottom-color: var(--burgundy);
 
-  box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.4);
+  box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.4); /* Geeft mijn vensters een harde schaduw voor een retro effect.
+     5px = horizontale verplaatsing naar rechts.
+     5px = verticale verplaatsing naar beneden.
+     0 = geen vervaging.
+     RGBA maakt de zwarte schaduw 40% zichtbaar. */
   padding: 1rem;
 }
 
 main > section h2 {
   background: linear-gradient(
     to bottom,
+    /*kleurovergang tussen 49% en 50%
+     creeert een glanzend effect, geïnspireerd op
+     de glossy interfaces uit de jaren 2000. */
     #a85c83 0%,
     #803356 49%,
     #702448 50%,
@@ -140,6 +219,7 @@ main > section h2 {
 
   color: var(--cream);
   font-size: 1.3rem;
+  font-weight: 500;
   margin: -1rem -1rem 1rem;
   padding: 0.7rem;
   border-bottom: 2px solid var(--burgundy);
@@ -150,39 +230,54 @@ main > section h2 {
 
 .desktop-menu h2 {
   text-align: center;
-  color: var(--pink);
+  color: var(--heading-color);
 }
 
 .desktop-menu ul {
   list-style: none;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(
+    2,
+    1fr
+  ); /* Met grid verdeel ik mijn navigatiemenu over twee kolommen.
+     Repeat(2, 1fr) betekent dat ik twee kolommen maak
+     die ieder een gelijk deel van de beschikbare ruimte innemen.
+
+     Hierdoor blijft mijn navigatie compact op mobiele schermen. */
   gap: 0.75rem;
 }
 
 .desktop-menu li:last-child {
+  /* Met de pseudo-class :last-child selecteer ik het laatste
+   lijstitem van mijn navigatiemenu.
+
+   Grid-column: 1 / -1 betekent dat het item begint bij
+   de eerste gridlijn en eindigt bij de laatste gridlijn.
+   Hierdoor neemt mijn laatste menu item de volledige breedte in. */
   grid-column: 1 / -1;
 }
 
 .desktop-menu a {
+  /* Met Flexbox centreer ik de inhoud van mijn links.
+     Align-items centreert de inhoud verticaal.
+     Justify-content centreert de inhoud horizontaal. */
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 100%;
-  box-sizing: border-box;
+  height: 100%; /* Zorgt ervoor dat de link de volledige hoogte van het lijstitem inneemt en het hele vlak klikbaar is. */
   background-color: var(--burgundy);
   border: 1px solid var(--pink);
   padding: 1rem 0.5rem;
   text-align: center;
-  text-decoration: none;
+  text-decoration: none; /* Verwijdert de standaard onderstreping van links */
   color: var(--light-pink);
 }
 
 .desktop-menu a:hover,
 .desktop-menu a:focus-visible {
   background-color: var(--pink);
-  color: var(--background);
+  color: var(--window-text);
 }
 
 /**************************
@@ -195,14 +290,23 @@ button {
   font-family: "Pixelify Sans", sans-serif;
 }
 
-main > section h2 {
-  font-size: 1.3rem;
-  font-weight: 500;
-}
-
 body {
+  /* Ik combineer twee achtergrondlagen.
+     De eerste laag is een transparante gradient.
+     De tweede laag is mijn achtergrondafbeelding.
+
+     Omdat beide kleuren van de gradient hetzelfde zijn,
+     ontstaat er een gelijkmatige overlay.
+
+     Met var(--overlay) verandert de kleur van deze laag
+     afhankelijk van het gekozen thema. Hierdoor kan ik
+     dezelfde achtergrondafbeelding gebruiken voor
+     zowel light als dark mode.
+
+     Dit maakt mijn achtergrond rustiger en zorgt ervoor
+     dat mijn content beter naar voren komt. */
   background-image:
-    linear-gradient(rgba(43, 13, 29, 0.4), rgba(43, 13, 29, 0.4)),
+    linear-gradient(var(--overlay), var(--overlay)),
     url("../images/background.jpg");
 
   background-size: cover;
@@ -210,16 +314,23 @@ body {
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
-@media (min-width: 900px) {
+@media /* Met een media query pas ik mijn layout aan op grotere schermen. Deze styling wordt toegepast vanaf een schermbreedte van 900px. */ (min-width: 900px) {
   main {
     max-width: 50rem;
   }
 
   .desktop-menu ul {
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(
+      5,
+      1fr
+    ); /* Verandert mijn navigatie van twee naar vijf gelijke
+       kolommen, zodat alle menu items naast elkaar staan. */
   }
 
   .desktop-menu li:last-child {
+    /* Overschrijft grid-column: 1 / -1 uit mijn mobiele styling.
+       Hierdoor neemt het laatste menu item niet meer de
+       volledige rij in, maar gewoon een kolom. */
     grid-column: auto;
   }
 }
@@ -229,10 +340,17 @@ body {
 
 .playlist {
   max-height: 15rem;
-  overflow-y: auto;
-  background-color: var(--cream);
-  border: 2px inset var(--pink);
-  padding: 0.5rem 0.5rem 0.5rem 2.5rem;
+  overflow-y: auto; /* Overflow-y bepaalt wat er gebeurt als de content
+     verticaal buiten de container valt.
+     Auto zorgt ervoor dat er alleen gescrold kan worden
+     wanneer de inhoud groter is dan de beschikbare ruimte. */
+  background-color: var(--card-background);
+  border: 2px inset var(--pink); /* Inset creeert een rand die naar binnen lijkt te vallen.
+     Hierdoor lijkt mijn playlist verdiept in het venster,
+     zoals bij oude muziekspelers en computerinterfaces. */
+  padding: 0.5rem 0.5rem 0.5rem 2.5rem; /* Volgorde: boven, rechts, onder, links.
+     Links gebruik ik extra padding (2.5rem), zodat de
+     nummering van mijn ordered list voldoende ruimte heeft. */
   scrollbar-color: var(--burgundy) var(--light-pink);
   scrollbar-width: thin;
 }
@@ -259,7 +377,11 @@ body {
 }
 
 .collection-grid li {
-  background-color: var(--cream);
+  /* Door ieder item een achtergrondkleur, rand en padding
+     te geven, creeer ik afzonderlijke kaarten.
+     Hierdoor is duidelijk welke afbeelding, titel en
+     aanvullende informatie bij elkaar horen. */
+  background-color: var(--card-background);
   border: 1px solid var(--pink);
   padding: 0.5rem;
   text-align: center;
@@ -267,9 +389,13 @@ body {
 
 .collection-grid img {
   width: 100%;
-  aspect-ratio: 2 / 3;
+  aspect-ratio: 2 / 3; /* Aspect-ratio bepaalt de verhouding tussen breedte en hoogte.
+     2 / 3 betekent dat de afbeelding 2 delen breed en 3 delen
+     hoog is. Hierdoor krijgen alle covers hetzelfde formaat. */
   object-fit: cover;
-  display: block;
+  display: block; /* Afbeeldingen zijn standaard inline-elementen.
+     Met display: block verwijder ik de extra ruimte
+     die onder inline-afbeeldingen kan ontstaan. */
 }
 
 .collection-grid h3 {
@@ -284,11 +410,97 @@ body {
 }
 
 #games .collection-grid img {
+  /* Met deze selector maak ik een uitzondering voor mijn games.
+   Ik gebruik contain in plaats van cover, zodat de volledige
+   gamecover zichtbaar blijft en er niets wordt afgesneden.
+   Hierdoor kan er wel lege ruimte rondom de afbeelding ontstaan. */
   object-fit: contain;
 }
 
 @media (min-width: 768px) {
   .collection-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(
+      3,
+      1fr
+    ); /* Vanaf een schermbreedte van 768px is er meer ruimte
+   beschikbaar en verander ik mijn grid van twee naar
+   drie gelijke kolommen. */
   }
+}
+/**************************
+* MARK: Theme switcher
+**************************/
+
+/* Met :has() controleer ik welke radio button
+   geselecteerd is. Met :checked herken ik de
+   actieve keuze van de bezoeker. */
+
+:root:has(input[name="theme"][value="light"]:checked) {
+  color-scheme: light;
+}
+
+:root:has(input[name="theme"][value="dark"]:checked) {
+  color-scheme: dark;
+}
+
+:root:has(input[name="theme"][value="auto"]:checked) {
+  color-scheme: light dark;
+}
+/* Ik maak de themakiezer compact en geef deze
+   dezelfde retro-uitstraling als mijn andere vensters. */
+
+.theme-switcher {
+  width: fit-content;
+  max-width: 100%;
+  min-width: 0;
+  margin: 1.5rem auto;
+  padding: 0.75rem;
+  background-color: var(--window-background);
+  color: var(--burgundy);
+  border: 3px outset var(--pink);
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+}
+
+.theme-switcher legend {
+  background: linear-gradient(to bottom, #a85c83, var(--burgundy));
+  color: var(--cream);
+  padding: 0.25rem 1rem;
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 1rem;
+}
+
+.theme-switcher label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.4rem 0.6rem;
+  margin: 0.15rem;
+  background-color: var(--pink);
+  border: 2px outset var(--pink);
+  cursor: pointer;
+}
+
+/* De geselecteerde optie lijkt ingedrukt,
+   zoals een knop in een oude computerinterface. */
+
+.theme-switcher label:has(input:checked) {
+  background-color: var(--burgundy);
+  color: var(--cream);
+  border-style: inset;
+}
+
+.theme-switcher input {
+  accent-color: var(--burgundy);
+}
+
+.theme-switcher label:hover {
+  border-color: var(--burgundy);
+}
+
+/* Ook bij toetsenbordbediening blijft zichtbaar
+   welke optie de focus heeft. */
+
+.theme-switcher label:has(input:focus-visible) {
+  outline: 2px solid var(--burgundy);
+  outline-offset: 3px;
 }

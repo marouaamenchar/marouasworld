@@ -19,23 +19,64 @@
   <body>
     <header>
       <h1>Maroua's World</h1>
+
       <p class="subtitle">♡ Est. 2004 ♡</p>
+      <!-- Met een class kan ik de subtitel apart vormgeven in CSS,
+       zonder andere p-elementen aan te passen. -->
 
       <nav>
+        <!-- Nav is een semantisch HTML-element dat aangeeft
+       dat dit onderdeel bedoeld is voor navigatie.
+       Dit draagt bij aan de toegankelijkheid. -->
         <ul>
+          <!-- Ul maakt een ongeordende lijst en li staat voor een lijstitem.
+         Ik gebruik een lijst omdat de navigatielinks bij elkaar horen
+         en geen verplichte volgorde hebben. -->
           <li><a href="index.html">Home</a></li>
           <li>
             <a href="https://github.com/marouaamenchar/marouasworld#readme"
               >Learning Log</a
             >
+            <!-- Met href geef ik aan waar de link naartoe verwijst.
+             Via deze link kan iemand direct mijn learning log bekijken.
+             #readme verwijst naar het README-gedeelte op GitHub. -->
           </li>
         </ul>
       </nav>
+      <!-- Met radio buttons kan de bezoeker zelf een thema kiezen.
+     Omdat alle inputs dezelfde name hebben, kan er maar
+     een optie tegelijk geselecteerd worden. -->
+
+      <fieldset class="theme-switcher">
+        <legend>♡ Appearance ♡</legend>
+
+        <label>
+          <input type="radio" name="theme" value="light" />
+          ☀ Light
+        </label>
+
+        <label>
+          <input type="radio" name="theme" value="dark" />
+          ☾ Dark
+        </label>
+
+        <label>
+          <input type="radio" name="theme" value="auto" checked />
+          ♡ Auto
+        </label>
+      </fieldset>
     </header>
 
     <main>
+      <!-- Main bevat de belangrijkste inhoud van mijn website. -->
       <nav class="desktop-menu" aria-label="Explore my world">
         <h2>Explore My World ♡</h2>
+        <!-- Met de class desktop-menu kan ik dit menu apart vormgeven in CSS.
+       Ik wil hiermee de uitstraling van een retro computerdesktop creëren.
+
+       Aria-label geeft het navigatiemenu een herkenbare naam
+       voor screenreaders en helpt om mijn twee navigatiemenu's
+       van elkaar te onderscheiden. -->
 
         <ul>
           <li><a href="#about">♡ About Me</a></li>
@@ -45,12 +86,24 @@
           <li><a href="#games">♥ My Games</a></li>
         </ul>
       </nav>
+      <!-- Met # in href verwijs ik naar een onderdeel met
+         een bijbehorend id op dezelfde pagina.
+         Hierdoor kunnen bezoekers direct naar hun gewenste
+         onderdeel navigeren zonder een nieuwe pagina te openen. -->
       <section class="welcome-window">
         <h2>♡ Welcome!</h2>
+        <!-- Met section groepeer ik de inhoud van mijn welkomstvenster.
+     De class welcome-window maakt het mogelijk om dit venster
+     apart vorm te geven in CSS. -->
 
         <div class="welcome-content">
           <div class="welcome-text">
+            <!-- Div is een neutraal HTML-element waarmee ik elementen
+       kan groeperen zonder er een semantische betekenis aan te geven.
+       Ik gebruik deze containers om de layout later verder uit te werken. -->
             <h3>Hi! I'm Maroua ♡</h3>
+            <!-- Met h3 geef ik aan dat deze kop onder de h2 valt.
+           Hierdoor ontstaat een logische inhoudelijke hiërarchie. -->
             <p>
               Welcome to my digital garden — a little corner of the internet
               where I collect the things I love.
@@ -64,21 +117,40 @@
       </section>
 
       <section class="music-window">
+        <!-- Met section groepeer ik alle onderdelen van mijn muziekspeler.
+     De muziekspeler is geïnspireerd op oude mediaspelers uit de jaren 2000
+     en sluit daarmee aan bij mijn nostalgische aesthetic. -->
         <h2>♫ Now Playing</h2>
 
         <p>Welcome to my soundtrack ♡</p>
 
         <div class="music-player">
+          <!-- Met deze div groepeer ik de inhoud van de muziekspeler,
+       zodat ik deze later als één geheel kan vormgeven in CSS. -->
           <p>♪ My favorite songs</p>
 
           <div class="player-controls">
+            <!-- Met player-controls groepeer ik de bedieningsknoppen.
+         Hierdoor kan ik ze later bijvoorbeeld met Flexbox
+         naast elkaar plaatsen. -->
             <button type="button" disabled>◀◀</button>
             <button type="button" disabled>▶</button>
             <button type="button" disabled>▶▶</button>
+            <!-- Button is een semantisch en interactief HTML-element.
+           Type="button" voorkomt dat de knop een formulier verstuurt.
+           Disabled zorgt ervoor dat de knoppen nog niet aanklikbaar zijn,
+           omdat mijn muziekspeler momenteel nog niet functioneel is. -->
           </div>
         </div>
       </section>
+
       <section id="about" class="about-window">
+        <!-- Met id="about" geef ik deze section een unieke naam.
+     Hierdoor kan ik vanuit mijn navigatiemenu met href="#about"
+     direct naar dit onderdeel verwijzen.
+
+     Met de class about-window kan ik dit venster indien nodig
+     apart vormgeven in CSS. -->
         <h2>♡ About Me</h2>
 
         <p>
@@ -93,10 +165,19 @@
         </p>
       </section>
       <section id="music" class="content-window">
+        <!-- Met de class content-window geef ik mijn muziek, films,
+     boeken en games dezelfde basisvormgeving.
+     Hierdoor hoef ik niet voor iedere section aparte CSS te schrijven
+     en zorg ik voor visuele consistentie. -->
         <h2>♫ On Repeat ♡</h2>
         <p>A little bit of everything I've been listening to lately.</p>
 
         <ol class="playlist">
+          <!-- Ol staat voor ordered list en zorgt voor een genummerde lijst.
+       Ik gebruik dit omdat ik de uitstraling van een playlist wil creeren.
+       Met de class playlist kan ik de lijst apart vormgeven in CSS
+       en ervoor zorgen dat bezoekers door de nummers kunnen scrollen. -->
+
           <li>Slayyyter – brand new chanel$</li>
           <li>Justin Bieber – Swap It Out</li>
           <li>Slayyyter – i think he's got a girl</li>
@@ -120,9 +201,21 @@
         <p>A little collection of movies I love ♡</p>
 
         <ul class="collection-grid">
+          <!-- Met de class collection-grid gebruik ik CSS Grid om mijn
+       films in kolommen weer te geven.
+       Ik hergebruik deze class ook bij mijn boeken en games.
+       Dit zorgt voor visuele consistentie en voorkomt dubbele CSS. -->
           <li>
+            <!-- Elk li-element bevat een filmposter, titel en releasejaar.
+         Door deze informatie te groeperen ontstaat er een kaart
+         waarin alle informatie over dezelfde film bij elkaar staat. -->
+
+            <!-- Met loading="lazy" worden mijn covers pas geladen
+     wanneer ze in de buurt van het zichtbare scherm komen.
+     Hierdoor verbeter ik de initiele laadtijd van mijn website. -->
             <img
-              src="./images/movies/back-to-the-future.jpg"
+              loading="lazy"
+              src="./images/movies/back-to-the-future.webp"
               alt="Back to the Future movie poster"
             />
             <h3>Back to the Future</h3>
@@ -131,7 +224,8 @@
 
           <li>
             <img
-              src="./images/movies/catching-fire.jpg"
+              loading="lazy"
+              src="./images/movies/catching-fire.webp"
               alt="The Hunger Games: Catching Fire movie poster"
             />
             <h3>The Hunger Games: Catching Fire</h3>
@@ -140,7 +234,8 @@
 
           <li>
             <img
-              src="./images/movies/prisoner-of-azkaban.jpg"
+              loading="lazy"
+              src="./images/movies/prisoner-of-azkaban.webp"
               alt="Harry Potter and the Prisoner of Azkaban movie poster"
             />
             <h3>Harry Potter and the Prisoner of Azkaban</h3>
@@ -149,7 +244,8 @@
 
           <li>
             <img
-              src="./images/movies/the-shining.jpg"
+              loading="lazy"
+              src="./images/movies/the-shining.webp"
               alt="The Shining movie poster"
             />
             <h3>The Shining</h3>
@@ -158,7 +254,8 @@
 
           <li>
             <img
-              src="./images/movies/eternal-sunshine.jpg"
+              loading="lazy"
+              src="./images/movies/eternal-sunshine.webp"
               alt="Eternal Sunshine of the Spotless Mind movie poster"
             />
             <h3>Eternal Sunshine of the Spotless Mind</h3>
@@ -167,7 +264,8 @@
 
           <li>
             <img
-              src="./images/movies/silence-of-the-lambs.jpg"
+              loading="lazy"
+              src="./images/movies/silence-of-the-lambs.webp"
               alt="The Silence of the Lambs movie poster"
             />
             <h3>The Silence of the Lambs</h3>
@@ -183,7 +281,8 @@
         <ul class="collection-grid">
           <li>
             <img
-              src="./images/books/the-perks-of-being-a-wallflower.jpg"
+              loading="lazy"
+              src="./images/books/the-perks-of-being-a-wallflower.webp"
               alt="Book cover of The Perks of Being a Wallflower"
             />
             <h3>The Perks of Being a Wallflower</h3>
@@ -192,7 +291,8 @@
 
           <li>
             <img
-              src="./images/books/a-thousand-splendid-suns.jpg"
+              loading="lazy"
+              src="./images/books/a-thousand-splendid-suns.webp"
               alt="Book cover of A Thousand Splendid Suns"
             />
             <h3>A Thousand Splendid Suns</h3>
@@ -201,7 +301,8 @@
 
           <li>
             <img
-              src="./images/books/the-kite-runner.jpg"
+              loading="lazy"
+              src="./images/books/the-kite-runner.webp"
               alt="Book cover of The Kite Runner"
             />
             <h3>The Kite Runner</h3>
@@ -209,14 +310,19 @@
           </li>
 
           <li>
-            <img src="./images/books/carrie.jpg" alt="Book cover of Carrie" />
+            <img
+              loading="lazy"
+              src="./images/books/carrie.webp"
+              alt="Book cover of Carrie"
+            />
             <h3>Carrie</h3>
             <p>Stephen King</p>
           </li>
 
           <li>
             <img
-              src="./images/books/doctor-sleep.jpg"
+              loading="lazy"
+              src="./images/books/doctor-sleep.webp"
               alt="Book cover of Doctor Sleep"
             />
             <h3>Doctor Sleep</h3>
@@ -225,7 +331,8 @@
 
           <li>
             <img
-              src="./images/books/the-ethnic-cleansing-of-palestine.jpg"
+              loading="lazy"
+              src="./images/books/the-ethnic-cleansing-of-palestine.webp"
               alt="Book cover of The Ethnic Cleansing of Palestine"
             />
             <h3>The Ethnic Cleansing of Palestine</h3>
@@ -241,7 +348,8 @@
         <ul class="collection-grid">
           <li>
             <img
-              src="./images/games/spider-man.jpg"
+              loading="lazy"
+              src="./images/games/spider-man.webp"
               alt="Marvel's Spider-Man game cover"
             />
             <h3>Marvel's Spider-Man</h3>
@@ -250,7 +358,8 @@
 
           <li>
             <img
-              src="./images/games/spider-man-miles-morales.jpg"
+              loading="lazy"
+              src="./images/games/spider-man-miles-morales.webp"
               alt="Spider-Man Miles Morales game cover"
             />
             <h3>Spider-Man: Miles Morales</h3>
@@ -259,16 +368,18 @@
 
           <li>
             <img
-              src="./images/games/mario-wonder.jpg"
-              alt="Super Mario Bros. Wonder game cover"
+              loading="lazy"
+              src="./images/games/stray.webp"
+              alt="Stray game cover"
             />
-            <h3>Super Mario Bros. Wonder</h3>
+            <h3>Stray</h3>
             <p>Nintendo Switch</p>
           </li>
 
           <li>
             <img
-              src="./images/games/mario-deluxe.jpg"
+              loading="lazy"
+              src="./images/games/mario-deluxe.webp"
               alt="New Super Mario Bros. U Deluxe game cover"
             />
             <h3>New Super Mario Bros. U Deluxe</h3>
@@ -277,7 +388,8 @@
 
           <li>
             <img
-              src="./images/games/mario-kart.jpg"
+              loading="lazy"
+              src="./images/games/mario-kart.webp"
               alt="Mario Kart 8 Deluxe game cover"
             />
             <h3>Mario Kart 8 Deluxe</h3>
@@ -285,8 +397,12 @@
           </li>
 
           <li>
-            <img src="./images/games/stray.jpg" alt="Stray game cover" />
-            <h3>Stray</h3>
+            <img
+              loading="lazy"
+              src="./images/games/mario-wonder.webp"
+              alt="Super Mario Bros. Wonder game cover"
+            />
+            <h3>Super Mario Bros. Wonder</h3>
             <p>Nintendo Switch</p>
           </li>
         </ul>
