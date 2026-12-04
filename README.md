@@ -52,6 +52,8 @@ Rocktype vonden wij het minst webby vanwege de beperkte interactie, minder duide
 **Opdracht** – Inspiratie verzamelen
 Voor mijn visuele onderzoek heb ik 50 afbeeldingen en 10 inspiratielinks verzameld. Deze heb ik verwerkt in een HTML-presentatie met Remark.
 
+![alt text](oefeningen/presentatie/marouas_world_01_internet.png) ![alt text](oefeningen/presentatie/marouas_world_02_tech.png) ![alt text](oefeningen/presentatie/marouas_world_03_typography.png) ![alt text](oefeningen/presentatie/marouas_world_04_mcbling.png) ![alt text](oefeningen/presentatie/marouas_world_05_patterns.png)
+
 **Check-out**
 
 1. Leg uit wat een Digital Garden is en waarom dat anders is dan een reguliere website.

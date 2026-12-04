@@ -38,6 +38,7 @@
 /* :root verwijst naar het hoogste element van mijn HTML-document.
    Door mijn custom properties hier te plaatsen, kan ik deze
    overal in mijn CSS gebruiken. */
+
 :root {
   /* Mijn website ondersteunt zowel light als dark mode.
      Standaard volgt de website de systeemvoorkeur van de bezoeker. */
@@ -503,4 +504,12 @@ body {
 .theme-switcher label:has(input:focus-visible) {
   outline: 2px solid var(--burgundy);
   outline-offset: 3px;
+}
+
+/********************
+  * player-controls
+*********************/
+
+figure {
+  margin: 0;
 }
