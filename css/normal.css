@@ -386,6 +386,15 @@ body {
   border: 1px solid var(--pink);
   padding: 0.5rem;
   text-align: center;
+
+  /* Met subgrid laat ik de titels, aanvullende informatie
+   en afbeeldingen van mijn kaarten op elkaar aansluiten.
+   Hierdoor blijven mijn kaarten netjes uitgelijnd,
+   ook wanneer sommige titels langer zijn dan andere. */
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 3;
+  gap: 0.25rem;
 }
 
 .collection-grid img {
@@ -403,6 +412,10 @@ body {
   font-family: "Pixelify Sans", sans-serif;
   font-size: 1rem;
   margin: 0.75rem 0 0;
+
+  /* Hiermee centreer ik korte en lange titels
+     verticaal binnen hun eigen gridrij. */
+  align-self: center;
 }
 
 .collection-grid p {
@@ -512,4 +525,157 @@ body {
 
 figure {
   margin: 0;
+}
+
+/******************
+  * Form
+  ****************/
+/* Het formulier krijgt de uitstraling van een retrovenster. */
+form {
+  max-width: 30em;
+  background-color: var(--light-pink);
+  color: var(--burgundy);
+  padding: 1em;
+  border: 3px outset var(--pink);
+  box-shadow: 5px 5px 0 rgb(0 0 0 / 40%);
+}
+
+/* Grid zorgt ervoor dat de tekst en invoervelden
+   onder elkaar staan. */
+label {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+
+/* Bij checkboxes gebruik ik flex zodat de checkbox
+   en de tekst naast elkaar staan. */
+label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+}
+
+fieldset {
+  min-width: 0;
+  border: 1px solid var(--burgundy);
+  padding: 1em;
+  background: var(--pink);
+  margin-block-end: 1em;
+}
+
+legend {
+  background: linear-gradient(to bottom, #a85c83, var(--burgundy));
+  color: var(--cream);
+  width: 100%;
+  padding: 0.5em 1em;
+  font-weight: bold;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+textarea {
+  background-color: var(--cream);
+  color: var(--burgundy);
+  border: 1px solid var(--burgundy);
+  padding: 0.5em;
+}
+
+/* De textarea groeit mee met de hoeveelheid tekst. */
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--burgundy);
+}
+
+input[type="checkbox"] {
+  accent-color: var(--burgundy);
+}
+
+button {
+  width: 100%;
+  background-color: var(--burgundy);
+  color: var(--cream);
+  padding: 0.75em;
+  border: 3px outset var(--pink);
+  cursor: pointer;
+}
+/* Hover: feedback wanneer ik met de muis
+   over een interactief element beweeg. */
+
+input:hover,
+textarea:hover {
+  border-color: deeppink;
+  background-color: white;
+}
+
+button:hover {
+  background-color: var(--pink);
+  color: var(--burgundy);
+}
+
+/* Focus: maakt duidelijk welk element
+   op dit moment geselecteerd is. */
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid deeppink;
+  outline-offset: 0.2em;
+}
+
+/* De knop lijkt ingedrukt wanneer ik erop klik. */
+
+button:active {
+  border-style: inset;
+}
+
+/* Een veld dat nog niet correct is ingevuld. */
+input:invalid,
+textarea:invalid {
+  border-color: var(--highlight-invalid);
+}
+
+/* Een veld dat correct is ingevuld. */
+input:valid,
+textarea:valid {
+  border-color: var(--highlight-valid);
+}
+
+/* De focuskleur verandert afhankelijk van de validatie. */
+input:invalid:focus,
+textarea:invalid:focus {
+  outline-color: var(--highlight-invalid);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline-color: var(--highlight-valid);
+}
+
+/* De hele groep verandert van kleur wanneer
+   alle verplichte velden correct zijn ingevuld. */
+fieldset:invalid {
+  background-color: var(--bg-invalid);
+}
+
+fieldset:valid {
+  background-color: var(--bg-valid);
+}
+
+/* Wanneer het hele formulier geldig is,
+   verandert de verzendknop van kleur. */
+form:valid button {
+  background-color: var(--highlight-valid);
+  color: var(--cream);
+}
+
+form:valid button:hover {
+  background-color: #285437;
 }
