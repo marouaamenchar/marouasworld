@@ -2,7 +2,9 @@ _Kopieer en plak hier jouw README.md uit sprint 1._
 
 ### Learning log
 
-**Sprint 0 - 9 november 2026**
+### Sprint 0
+
+9 november 2026
 
 1. Wat is een source hosting platform en welke heb ik gekozen?
 
@@ -53,10 +55,8 @@ Rocktype vonden wij het minst webby vanwege de beperkte interactie, minder duide
 
 <img width="2996" height="2204" alt="IMG_4024" src="https://github.com/user-attachments/assets/15b0457f-d13d-43e0-8917-8aef1d8fca0e" />
 
-
 **Opdracht** – Inspiratie verzamelen
 Voor mijn visuele onderzoek heb ik 50 afbeeldingen en 10 inspiratielinks verzameld. Deze heb ik verwerkt in een HTML-presentatie met Remark.
-
 
 **Check-out**
 
@@ -96,14 +96,12 @@ Voor de eerste stap van mijn Visual research heb ik ongeveer 25 afbeeldingen ver
 
 <img width="901" height="707" alt="Screenshot 2026-12-04 at 10 21 48" src="https://github.com/user-attachments/assets/6b8daf86-d682-4350-a60e-28e90e536aa4" />
 
-
 **Opdracht** – Abstracte vertaling
 In plaats van alleen naar letterlijke afbeeldingen van oude computers en websites te zoeken, heb ik gekeken naar de eigenschappen van de vormgeving zelf. Hierbij heb ik vooral gelet op kleurgebruik, typografie, contrast, patronen.
 
 Hierdoor kreeg ik meer ideeën over hoe ik de gewenste sfeer kan overbrengen zonder letterlijk een bestaande website na te maken.
 
 <img width="900" height="649" alt="Screenshot 2026-12-04 at 10 21 54" src="https://github.com/user-attachments/assets/ce4c6707-edfa-442f-b9e2-2fc2a6d669fb" />
-
 
 **Opdracht** – Uitgangspunten voor schetsen
 Vanuit mijn Visual Research heb ik vier visuele uitgangspunten opgesteld waarmee ik verder wil ontwerpen.
@@ -118,13 +116,10 @@ Vanuit mijn Visual Research heb ik vier visuele uitgangspunten opgesteld waarmee
 
 <img width="1246" height="662" alt="Screenshot 2026-12-04 at 10 22 01" src="https://github.com/user-attachments/assets/0bbb8738-67c8-4c37-9954-d98569fc6d27" />
 
-
-
 Crazy 8
 Tijdens de Crazy 8 heb ik acht verschillende ideeën geschetst voor mijn Digital Garden.
 
 <img width="2656" height="1712" alt="IMG_4149" src="https://github.com/user-attachments/assets/5c2cab08-ad8a-44e3-8944-5480a1ca9731" />
-
 
 **Check-out**
 
@@ -153,7 +148,6 @@ Mini-styleguide
 Vanuit mijn Visual Research en schetsen heb ik een eerste mini-styleguide gemaakt. Ik heb gekozen voor roze en bordeauxrood als belangrijkste kleuren. Deze kleuren sluiten aan bij mijn inspiratie en zorgen voor een combinatie van een romantische, donkere en nostalgische uitstraling.
 
 <img width="2992" height="2216" alt="IMG_4150" src="https://github.com/user-attachments/assets/9b75b0b6-f3b0-41cf-bccf-f5a4deffd4e8" />
-
 
 **Eerste HTML-structuur**
 Na het maken van mijn schetsen en mini-styleguide ben ik begonnen met het vertalen van mijn ontwerp naar HTML.
@@ -208,8 +202,6 @@ Samen met mijn groepje hebben we deelvragen opgesteld bij een hoofdvraag. Vervol
 
 - Media queries: de vormgeving aanpassen vanaf een bepaalde schermbreedte.
 
-  
-
 **Check out**
 
 1. Leg uit wanneer een website 'lelijk' wordt en geef voorbeelden van wat je kunt doen om deze onderdelen te verbeteren.
@@ -243,14 +235,142 @@ Een grid geeft je een vaste structuur waarbinnen je verschillende elementen kunt
 
 Ik wil vooral letten op gelijkheid en witruimte. Mijn website heeft een vrij decoratieve stijl, waardoor het snel druk kan worden. Door dezelfde vormgeving te gebruiken voor mijn vensters en kaarten en voldoende ruimte tussen de onderdelen te houden, wil ik ervoor zorgen dat mijn website overzichtelijk blijft zonder dat de aesthetic verloren gaat.
 
+### Sprint 2
 
+4 december 2026
 
+Vandaag heb ik feedback gekregen op mijn Digital Garden.
 
+Vormgeving
+Over het algemeen ziet mijn website er goed uit. De bovenkant is momenteel een beetje druk, maar dit kan ik later verbeteren. Ik heb een schets laten zien van hoe ik mijn titel uiteindelijk wil vormgeven, met een hart, sierlijke typografie en glitterelementen die aansluiten bij mijn Y2K gothic-glam aesthetic.
 
+Code en werkwijze
+Mijn code ziet er goed uit en de comments die ik toevoeg zijn duidelijk en mogen blijven staan. Ook kreeg ik positieve feedback op mijn werkwijze. Ik werk de practicums eerst uit in CodePen, experimenteer vervolgens met de technieken en pas deze daarna toe in mijn eigen stijl in VSCodium.
+Ondanks dat ik ziek ben geweest, heb ik volgens de feedback goed gewerkt en voldoende voortgang geboekt.
+
+Music player
+Ik wil mijn muziekspeler functioneel maken, zodat bezoekers meerdere nummers kunnen afspelen. Ik heb als advies gekregen om hiervoor JavaScript te gebruiken. Hier ga ik mij verder in verdiepen.
+Ik mag hierbij AI gebruiken, maar het is belangrijk dat ik mijn volledige gesprek bewaar en kan laten zien, zodat mijn gebruik van AI en mijn leerproces transparant blijven.
+Link naar een andere Digital Garden
+Ik ben vrij in hoe ik de link naar een andere Digital Garden vormgeef. Ik wil hiervoor verschillende ideeën en variaties bedenken die aansluiten bij de stijl van mijn eigen website.
+
+Film-, boeken- en gamekaarten
+Van een andere docent kreeg ik het advies om de titel en aanvullende informatie boven de afbeelding te plaatsen. Ik heb dit inmiddels aangepast, maar ben nog niet tevreden over de visuele uitstraling. Hier wil ik verder mee experimenteren.
+
+Learning log
+Ik moet mijn README verder bijwerken met mijn recente practicums, ontwerpkeuzes, experimenten en ontvangen feedback.
+
+Reflectie
+Ik ben blij met de ontvangen feedback, omdat ik vooraf twijfelde of ik voldoende voortgang had geboekt. Ik weet nu dat mijn huidige werkwijze goed is en dat ik verder kan bouwen op mijn bestaande website. De komende dagen wil ik mij vooral richten op de functionaliteit van mijn muziekspeler en het verder verbeteren van mijn ontwerp.
+
+**Lettertypen**
+
+Ik heb mijn drie lettertypen lokaal opgeslagen en omgezet van TTF naar WOFF2:
+
+- Manufacturing Consent – voor mijn hoofdtitel.
+- Pixelify Sans – voor mijn koppen en navigatie.
+- VT323 – voor mijn algemene tekst.
+
+Met @font-face laad ik mijn lettertypen lokaal in. Hierdoor is mijn website voor het laden van de lettertypen niet afhankelijk van een externe dienst. Ook heb ik de bijbehorende licentiebestanden toegevoegd.
+
+Daarnaast gebruik ik font-display: swap, zodat mijn tekst zichtbaar blijft tijdens het laden van de lettertypen.
+
+**Afbeeldingen**
+
+Ik heb met Affinity mijn 18 film-, boeken- en gamecovers omgezet van JPG naar WebP. Hierbij heb ik gebruikgemaakt van een batchbewerking, zodat ik niet iedere afbeelding afzonderlijk hoefde aan te passen.
+
+Ik heb de verwijzingen naar de afbeeldingen in mijn HTML aangepast en gecontroleerd of alle covers nog zichtbaar waren.
+
+Daarnaast heb ik loading="lazy" toegevoegd aan mijn covers, zodat afbeeldingen buiten het zichtbare gedeelte van de pagina later geladen kunnen worden.
+
+**Wat heb ik geleerd?**
+
+Ik heb geleerd dat niet alleen de vormgeving, maar ook de bestandsgrootte en het bestandsformaat belangrijk zijn bij het bouwen van een website. Door mijn lettertypen en afbeeldingen te optimaliseren, kan ik mijn website efficiënter maken zonder mijn gewenste aesthetic te verliezen.
+
+**Responsive design en Subgrid**
+
+Naar aanleiding van de feedback van mijn docent heb ik de titels en aanvullende informatie van mijn film-, boeken- en gamekaarten boven de afbeeldingen geplaatst.
+
+Hierdoor ontstond een nieuw probleem. Omdat sommige titels langer zijn dan andere, begonnen de afbeeldingen niet meer op dezelfde hoogte. Dit zorgde voor een onrustige uitstraling.
+
+Ik heb dit opgelost met CSS Subgrid. Hierdoor delen mijn kaarten dezelfde gridrijen en worden de titels, aanvullende informatie en afbeeldingen beter uitgelijnd.
+
+Daarnaast heb ik met CSS Grid en media queries ervoor gezorgd dat mijn collecties zich aanpassen aan verschillende schermformaten. Op kleinere schermen worden twee kolommen weergegeven en vanaf 768px worden dit drie kolommen.
+
+**Wat heb ik geleerd?**
+
+Ik heb geleerd dat een kleine verandering in de volgorde van mijn content invloed kan hebben op de volledige layout. Met Subgrid kan ik meer eenheid en structuur creëren, terwijl mijn kaarten verschillende hoeveelheden tekst bevatten.
+
+Hierbij pas ik ook de ontwerpprincipes gelijkheid, uitlijning en visuele hiërarchie toe.
+
+## Light en dark mode
+
+Ik heb een themakiezer toegevoegd waarmee bezoekers zelf kunnen kiezen tussen light, dark en auto mode.
+
+Hiervoor heb ik gebruikgemaakt van color-scheme, light-dark(), custom properties, :has() en :checked. Hierdoor kan ik verschillende kleurthema's aanbieden zonder JavaScript te gebruiken.
+
+Bij beide thema's heb ik geprobeerd mijn oorspronkelijke Y2K gothic-glam aesthetic te behouden.
+
+Ik vind het belangrijk dat bezoekers zelf kunnen bepalen welke weergave zij prettig vinden.
+
+## Guestbook
+
+Naar aanleiding van het formulierenpracticum heb ik een guestbook toegevoegd aan mijn Digital Garden. Dit past goed bij mijn concept, omdat guestbooks een herkenbaar onderdeel waren van persoonlijke websites uit de jaren 2000.
+
+**Gebruikte technieken**
+
+- Form, fieldset, legend en label.
+- Verschillende input types.
+- Required voor verplichte invoervelden.
+- :valid en :invalid voor validatie.
+- :hover, :focus en :active voor interactie.
+- Field-sizing: content voor een meegroeiend tekstveld.
+
+**Problemen en iteraties**
+
+In mijn eerste versie had het guestbook een dubbele vensterrand en nam het tekstveld te veel ruimte in. Ik heb dit opgelost door het formulier in een eigen section te plaatsen, de dubbele rand te verwijderen en de minimale hoogte van het tekstveld aan te passen.
+
+Ook merkte ik dat de styling van mijn formulier invloed had op mijn themakiezer. Hierdoor veranderden de kleuren van mijn themakiezer onbedoeld.
+
+Ik heb dit opgelost door mijn CSS-selectors specifieker te maken met .guestbook-window.
+
+Het guestbook is op dit moment nog niet volledig functioneel. De validatie werkt, maar berichten worden nog niet opgeslagen. Ik wil met mijn docenten bespreken hoe ik deze functionaliteit verder kan ontwikkelen.
+
+## Toegankelijkheid
+
+Na het toegankelijkheidspracticum heb ik verschillende verbeteringen toegepast op mijn eigen Digital Garden.
+
+**Skiplink**
+
+Ik heb een skiplink toegevoegd waarmee toetsenbordgebruikers direct naar de belangrijkste inhoud van mijn website kunnen navigeren.
+
+Ik heb de skiplink vormgegeven in de stijl van mijn retro vensters en de werking getest met Tab en Enter.
+
+**Focus states**
+
+Ik heb duidelijke focusranden toegevoegd aan mijn interactieve elementen. Deze heb ik getest in zowel light als dark mode.
+
+Bij mijn guestbook viel het mij op dat sommige focuskleuren niet goed aansloten bij mijn ontwerp. Daarom heb ik deze aangepast.
+
+**Toetsenbordnavigatie**
+
+Mijn playlist heeft een beperkte hoogte en is scrollbaar. Met tabindex="0" heb ik ervoor gezorgd dat toetsenbordgebruikers de playlist kunnen selecteren en met de pijltjestoetsen kunnen scrollen. Ik heb dit zelf getest.
+
+**Semantiek en ARIA**
+
+Ik heb aria-labels toegevoegd aan mijn navigatiemenu's, zodat screenreadergebruikers de verschillende menu's beter van elkaar kunnen onderscheiden.
+
+**Wat heb ik geleerd?**
+
+Ik heb geleerd dat ik bij het ontwerpen niet alleen moet nadenken over hoe mijn website eruitziet, maar ook over hoe verschillende gebruikers mijn website kunnen bedienen.
+
+Ik wil dat mijn Digital Garden persoonlijk en expressief blijft, maar tegelijkertijd toegankelijk is voor zoveel mogelijk mensen.
+
+Mijn volgende stap is het volledig testen van mijn Digital Garden met VoiceOver en het controleren van mijn kleurcontrast.
 
 ### Practicums
 
-**Sprint 0 – Interactie: MMD, micro-interacties & forms**
+### Sprint 0 – Interactie: MMD, micro-interacties & forms
 
 **Opdracht**
 
@@ -270,18 +390,355 @@ Daarnaast heb ik rekening gehouden met constraints, zoals het maximale aantal in
 
 Ik ben tevreden met de indeling en structuur van mijn ontwerp. Het is nog geen volledig uitgewerkt of interactief prototype, maar het laat wel duidelijk zien hoe het formulier bedoeld is te werken.
 
-### Huidige status – einde Sprint 1
+### Sprint 0 – Schetsen van interactie en animatie
 
-Mijn README is op dit moment nog niet volledig bijgewerkt. In het begin vond ik het lastig om te bepalen hoe ik mijn proces en practicums het beste kon documenteren. Hierdoor heb ik voornamelijk prioriteit gegeven aan het ontwerpen en bouwen van mijn Digital Garden.
+**Wat heb ik gedaan?**
 
-Ik heb meerdere practicums uitgevoerd die ik nog moet toevoegen aan mijn learning log. Ook ontbreken er nog afbeeldingen, screenshots en andere onderdelen van mijn ontwerpproces. Daarnaast moet ik een aantal practicums nog afronden.
+Tijdens dit practicum heb ik verschillende interacties en animaties geschetst aan de hand van opdrachten rondom Spotify.
 
-Mijn volgende stappen zijn:
+**Wat heb ik geleerd?**
 
-- Mijn uitgevoerde practicums documenteren.
-- De resterende practicums afronden.
-- Afbeeldingen van mijn Visual Research, schetsen en styleguide toevoegen.
-- Mijn ontwerpkeuzes verder onderbouwen met Webby vocabulaire.
-- Mijn Digital Garden verder ontwikkelen op het gebied van toegankelijkheid, responsive design en interactie.
+Ik heb geleerd dat schetsen niet alleen bedoeld zijn om de vormgeving te onderzoeken, maar ook om het gedrag en de interactie van een digitaal product zichtbaar te maken. Door eerst te schetsen kan ik verschillende ideeën onderzoeken voordat ik begin met programmeren.
 
-Ik ga mijn best doen om deze achterstand zo snel mogelijk in te halen.
+### Sprint 0 – Praktische CSS
+
+**Wat heb ik gedaan?**
+
+Tijdens dit practicum heb ik een website over boeken vormgegeven in CodePen. Hierbij heb ik gewerkt met semantische HTML, typografie, afbeeldingen, lijsten, formulieren en CSS custom properties.
+
+Daarnaast heb ik de oefeningen van CSS Diner afgerond.
+
+**Wat heb ik geleerd?**
+
+- HTML-elementen gericht selecteren met CSS-selectors.
+- Kleuren en witruimte centraal vastleggen met custom properties.
+- Afbeeldingen responsive maken.
+- Interactieve elementen vormgeven met hover en focus.
+- Formulieren structureren met labels en fieldsets.
+
+**Toepassing op mijn Digital Garden**
+
+Ik heb deze technieken gebruikt bij het opbouwen van de basisstructuur en vormgeving van mijn eigen website.
+
+### Sprint 0 – CSS: fonts met kleur en effecten
+
+**Wat heb ik gedaan?**
+
+- Oefening 1: Lokale lettertypen toegevoegd met @font-face.
+- Oefening 2: Geëxperimenteerd met typografie, kleuren en tekstschaduwen.
+- Oefening 3: Zes verschillende typografische ontwerpen nagemaakt: MYST, Neon, CMYK, Ticket, Brillo en Wazig.
+- Oefening 4: Alle zes de ontwerpen interactief gemaakt met hover-effecten en transitions.
+
+**Wat heb ik geleerd?**
+
+- Lokale lettertypen gebruiken.
+- Meerdere tekstschaduwen combineren.
+- Werken met gradients en backdrop-filter.
+- Elementen animeren met transition, rotate, scale en translate.
+- CSS nesting en hover-selectors correct toepassen.
+
+**Problemen en iteraties**
+
+Bij Ticket werkte mijn hover-effect eerst niet, omdat ik mijn selector verkeerd had geplaatst. Dit heb ik opgelost door de hover-selector buiten het oorspronkelijke CSS-blok te plaatsen.
+
+Bij Wazig was het oorspronkelijke hover-effect nauwelijks zichtbaar. Daarom heb ik het effect aangepast: de achtergrond wordt scherper en het tekstblok wordt groter.
+
+**Toepassing op mijn Digital Garden**
+
+Ik kan deze technieken gebruiken voor mijn retro Y2K-vormgeving, bijvoorbeeld bij mijn titels, navigatie-iconen, vensters en interactieve elementen.
+
+### Sprint 1 – Light & dark theme
+
+**Wat heb ik gedaan?**
+
+Tijdens dit practicum heb ik onderzocht hoe een website zich kan aanpassen aan de kleurvoorkeuren van een gebruiker.
+
+Ik heb gewerkt met color-scheme, light-dark(), custom properties en radio buttons. Met :has() en :checked heb ik een themakiezer gemaakt waarmee de gebruiker zelf een thema kan selecteren.
+
+**Wat heb ik geleerd?**
+
+- Verschillende kleurthema's maken zonder JavaScript.
+- Rekening houden met de systeemvoorkeuren van gebruikers.
+- Custom properties gebruiken voor verschillende kleurthema's.
+- Gebruikers controle geven over de weergave van een website.
+
+**Toepassing op mijn Digital Garden**
+
+Ik heb een themakiezer toegevoegd waarmee bezoekers kunnen kiezen tussen light, dark en auto. Hierbij heb ik geprobeerd mijn oorspronkelijke aesthetic in beide thema's te behouden.
+
+### Sprint 1 – Mooie kleuren en gradients
+
+**Wat heb ik gedaan?**
+
+- Oefening 1: Verschillende gradients nagemaakt.
+- Oefening 2: Acht vlaggen nagemaakt met CSS.
+- Oefening 3: Geëxperimenteerd met geanimeerde gradients.
+
+Ik heb gewerkt met linear-gradient, radial-gradient, conic-gradient en repeating gradients.
+
+**Wat heb ik geleerd?**
+
+- Verschillende soorten gradients gebruiken en combineren.
+- Werken met kleurstops, percentages en hoeken.
+- Scherpe en geleidelijke kleurovergangen maken.
+- Custom properties animeren met @property.
+- Gradients interactief maken met transitions.
+
+**Problemen en iteraties**
+
+Bij de laatste animatie kwam mijn overgang niet overeen met het voorbeeld. Door te experimenteren met de transition van mijn custom property heb ik het gewenste effect uiteindelijk bereikt.
+
+**Toepassing op mijn Digital Garden**
+
+Ik gebruik linear-gradient voor de glanzende titelbalken van mijn retro vensters. Hierdoor kan ik de uitstraling van oude computerinterfaces nabootsen zonder hiervoor aparte afbeeldingen te gebruiken.
+
+### Sprint 1 – Grid 101 & Media queries 101
+
+**Wat heb ik gedaan?**
+
+Tijdens dit practicum heb ik verschillende layouts gemaakt met CSS Grid en media queries.
+
+Bij een van de oefeningen heb ik kaarten met sprookjes vormgegeven. Hierbij heb ik afbeeldingen, titels, teksten, beoordelingen, knoppen en links binnen een grid geplaatst.
+
+**Wat heb ik geleerd?**
+
+- Kolommen en rijen maken met CSS Grid.
+- Flexibele layouts maken met auto-fit en minmax().
+- Elementen over meerdere kolommen en rijen laten lopen.
+- Werken met max-content, min-content en fr.
+- Layouts aanpassen aan verschillende schermformaten met media queries.
+
+**Reflectie**
+
+In het begin vond ik het lastig om te begrijpen hoe gridrijen en gridkolommen samenwerken. Door verschillende eigenschappen uit te proberen begrijp ik beter hoe ik elementen gericht kan positioneren.
+
+**Toepassing op mijn Digital Garden**
+
+Ik heb CSS Grid en media queries gebruikt voor mijn navigatiemenu en mijn film-, boeken- en gamekaarten.
+
+Hierdoor kan mijn website zich aanpassen aan verschillende schermformaten zonder dat ik voor ieder scherm een aparte HTML-structuur hoef te maken.
+
+### Sprint 2 – Alles over afbeeldingen
+
+**Wat heb ik gedaan?**
+
+Tijdens dit practicum heb ik geëxperimenteerd met verschillende manieren om afbeeldingen op een website weer te geven. Ik heb hiervoor afbeeldingen verzameld die aansluiten bij mijn Y2K aesthetic en deze omgezet naar WebP.
+
+Daarnaast heb ik gewerkt met achtergrondafbeeldingen en interactieve SVG-afbeeldingen.
+
+**Wat heb ik geleerd?**
+
+- Afbeeldingen optimaliseren met WebP.
+- Verschillende beeldverhoudingen gebruiken met aspect-ratio.
+- Afbeeldingen passend maken met object-fit en object-position.
+- Achtergrondafbeeldingen positioneren en schalen.
+- SVG-afbeeldingen interactief maken met CSS.
+
+**Problemen en iteraties**
+
+Bij de oefening met achtergrondafbeeldingen kregen mijn elementen eerst allemaal dezelfde afbeelding. Dit kwam doordat ik mijn nth-of-type-selectors verkeerd had geplaatsts. Door deze buiten het oorspronkelijke CSS-blok te plaatsen, kreeg ieder element de juiste afbeelding.
+
+**Toepassing op mijn Digital Garden**
+
+Ik heb deze technieken toegepast op mijn film-, boeken- en gamecovers en mijn achtergrond.
+
+### Sprint 2 – Formulieren
+
+**Wat heb ik gedaan?**
+
+Tijdens dit practicum heb ik een formulier gemaakt en vormgegeven in mijn eigen Y2K-stijl. Hierbij heb ik rekening gehouden met verschillende invoervelden, validatie en interactie.
+
+**Wat heb ik geleerd?**
+
+- Formulieren structureren met labels, fieldsets en legends.
+- Verschillende input types gebruiken.
+- Verplichte velden instellen met required.
+- Visuele feedback geven met :valid en :invalid.
+- Een tekstveld automatisch laten meegroeien met field-sizing: content.
+
+**Toepassing op mijn Digital Garden**
+
+Ik heb de kennis uit dit practicum direct toegepast door een guestbook toe te voegen aan mijn website.
+
+### Sprint 2 – Grid areas
+
+**Wat heb ik gedaan?**
+
+Tijdens dit practicum heb ik een kaart gemaakt waarvan de layout verandert afhankelijk van de schermgrootte.
+
+Op een klein scherm staan de afbeelding, titel, tekst en link onder elkaar. Op een groter scherm staat de afbeelding links en de overige informatie rechts.
+
+**Wat heb ik geleerd?**
+
+- Gridgebieden benoemen met grid-template-areas.
+- Elementen positioneren met grid-area.
+- De indeling van een layout aanpassen met media queries.
+- De visuele indeling veranderen zonder de HTML-structuur aan te passen.
+
+### Sprint 2 – Position & Dialogs
+
+**Wat heb ik gedaan?**
+
+Tijdens dit practicum heb ik geëxperimenteerd met verschillende positioneringstechnieken en interactieve dialoogvensters.
+
+Ik heb onder andere een sticky header, een vaste chatknop en verschillende tekstposities over afbeeldingen gemaakt. Daarnaast heb ik modal en modeless dialogs vormgegeven en geanimeerd.
+
+**Wat heb ik geleerd?**
+
+- Werken met relative, absolute, fixed en sticky positioning.
+- Elementen over elkaar plaatsen met z-index.
+- Het HTML-element dialog gebruiken.
+- Een backdrop vormgeven met kleur en blur.
+- Dialoogvensters animeren met transitions en @starting-style.
+- Rekening houden met prefers-reduced-motion.
+
+**Toepassing op mijn Digital Garden**
+
+Deze technieken kunnen goed aansluiten bij mijn retro desktopconcept, bijvoorbeeld voor interactieve pop-upvensters.
+
+### Sprint 2 – Toegankelijkheid
+
+**Wat heb ik gedaan?**
+
+Tijdens dit practicum heb ik een bestaande website toegankelijker gemaakt voor verschillende gebruikers.
+
+Ik heb de website getest met mijn toetsenbord, VoiceOver en een contrastchecker.
+
+**Toetsenbordnavigatie**
+
+In de oorspronkelijke website waren verschillende navigatie-elementen niet bereikbaar met het toetsenbord. Ik heb deze vervangen door echte links en duidelijke focus states toegevoegd.
+
+Ook heb ik een skiplink toegevoegd.
+
+**Screenreader**
+
+Ik heb met VoiceOver gecontroleerd of de structuur en inhoud van de website begrijpelijk waren.
+
+Ik heb verbeteringen aangebracht aan:
+
+- Semantische HTML en landmarks.
+- De hiërarchie van headings.
+- Navigatielijsten.
+- Alternatieve teksten bij afbeeldingen.
+- Labels, fieldsets en legends bij formulieren.
+- Verschillende input types.
+
+**Kleurcontrast**
+
+Met de WebAIM Contrast Checker heb ik verschillende kleurencombinaties gecontroleerd.
+
+Navigatie:
+
+- Voor: #5F9EA0 op #ADD8E6 – 1.99:1.
+- Na: #285759 op #ADD8E6 – 5.28:1.
+
+Knop:
+
+- Voor: #FFFFFF op #FF1493 – 3.63:1.
+- Na: #FFFFFF op #CC0066 – 5.58:1.
+
+Beide aangepaste kleurencombinaties voldoen aan de WCAG AA-contrasteis voor normale tekst.
+
+**Wat heb ik geleerd?**
+
+Ik heb geleerd dat een website er visueel goed uit kan zien, maar daardoor niet automatisch toegankelijk is. Door zelf met een toetsenbord en screenreader te testen, ontdekte ik problemen die ik tijdens het ontwerpen niet had opgemerkt.
+
+**Toepassing op mijn Digital Garden**
+
+Ik heb verschillende technieken uit dit practicum direct toegepast op mijn eigen website, waaronder een skiplink, focus states, ARIA-labels en toetsenbordnavigatie.
+
+### Bronnen en hulpmiddelen
+
+## Bronnen en gebruikte technieken
+
+### HTML en semantiek
+
+- [MDN – Semantics](https://developer.mozilla.org/en-US/docs/Glossary/Semantics)
+- [MDN – Headings](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/Heading_Elements)
+- [MDN – Radio buttons](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/radio)
+- [MDN – Fieldset](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/fieldset)
+- [MDN – ARIA-label](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-label)
+
+### CSS en vormgeving
+
+- [MDN – Custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascading_variables/Using_CSS_custom_properties)
+- [MDN – CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors)
+- [MDN – CSS values and units](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Values_and_units)
+- [MDN – Box shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow)
+- [MDN – Text shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/text-shadow)
+- [MDN – Linear gradient](https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/linear-gradient)
+- [CSS Diner](https://flukeout.github.io/)
+
+### Responsive design
+
+- [CSS-Tricks – Complete guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
+- [CSS-Tricks – Complete guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- [MDN – Media queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries)
+- [MDN – Subgrid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Subgrid)
+- [MDN – Clamp](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp)
+- [Web.dev – Responsive design](https://web.dev/learn/design/)
+
+### Light en dark mode
+
+- [MDN – Color scheme](https://developer.mozilla.org/en-US/docs/Web/CSS/color-scheme)
+- [MDN – Light-dark](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/light-dark)
+- [MDN – :has()](https://developer.mozilla.org/en-US/docs/Web/CSS/:has)
+- [MDN – :checked](https://developer.mozilla.org/en-US/docs/Web/CSS/:checked)
+
+### Lettertypen
+
+- [Google Fonts – Manufacturing Consent](https://fonts.google.com/specimen/Manufacturing+Consent)
+- [Google Fonts – Pixelify Sans](https://fonts.google.com/specimen/Pixelify+Sans)
+- [Google Fonts – VT323](https://fonts.google.com/specimen/VT323)
+- [MDN – @font-face](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face)
+- [Web.dev – Optimize web fonts](https://web.dev/learn/performance/optimize-web-fonts)
+
+### Afbeeldingen en performance
+
+- [MDN – WebP](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types#webp_image)
+- [MDN – Aspect ratio](https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio)
+- [MDN – Object fit](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit)
+- [MDN – Background size](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size)
+- [Web.dev – Lazy loading](https://web.dev/articles/browser-level-image-lazy-loading)
+
+### Toegankelijkheid
+
+- [WebAIM – Contrast Checker](https://webaim.org/resources/contrastchecker/)
+- [W3C – Introduction to accessibility](https://www.w3.org/WAI/fundamentals/accessibility-intro/)
+- [W3C – Images tutorial](https://www.w3.org/WAI/tutorials/images/)
+- [MDN – Focus visible](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible)
+- [W3Schools – Skiplinks](https://www.w3schools.com/accessibility/accessibility_skip_links.php)
+
+### Lesmateriaal
+
+- Practicumopdrachten en voorbeelden via DLO.
+- CodePen-voorbeelden van docenten.
+- Feedback tijdens de werkgroepen.
+
+### Gebruik van AI
+
+Tijdens het ontwikkelen van mijn Digital Garden heb ik ChatGPT gebruikt als hulpmiddel bij het begrijpen en het uitleggen van HTML en CSS code.
+
+## Reflectie – einde Sprint 2
+
+Tijdens Sprint 2 heb ik veel nieuwe technieken geleerd en toegepast op mijn Digital Garden. Ondanks dat ik door ziekte achterliep, heb ik mijn practicums ingehaald en verder gewerkt aan mijn website.
+
+Ik merk dat ik steeds zelfstandiger word in het schrijven van HTML en CSS. Waar ik in het begin vooral bezig was met het begrijpen van de basis, kan ik nu steeds beter zelf experimenteren, problemen herkennen en oplossingen bedenken.
+
+Mijn Digital Garden begint steeds meer aan te sluiten bij het concept dat ik tijdens Sprint 1 heb bedacht. Ik ben tevreden met de Y2K gothic-glam uitstraling en de persoonlijke elementen die ik heb toegevoegd.
+
+Daarnaast ben ik mij bewuster geworden van het belang van toegankelijkheid, responsive design en performance. Een website moet niet alleen mooi zijn, maar ook goed werken voor verschillende gebruikers.
+
+Een verbeterpunt voor mezelf is het bijhouden van mijn Learning Log. Ik wil voortaan direct na een practicum mijn bevindingen, ontwerpkeuzes, problemen en oplossingen documenteren, zodat ik dit niet allemaal achteraf hoef te doen.
+
+### Weekendplanning
+
+- De bovenkant van mijn website rustiger vormgeven.
+- Experimenteren met een nieuw ontwerp voor mijn logo.
+- De muziekspeler verder ontwikkelen.
+- De webring-links vormgeven.
+- Mijn Digital Garden testen met VoiceOver.
+- Het kleurcontrast van mijn website controleren.
+- Mijn website verder testen op mobiel en desktop.
+- Met mijn docenten bespreken hoe ik mijn guestbook functioneel kan maken.
+- Mijn Learning Log aanvullen met screenshots en practicumlinks.
