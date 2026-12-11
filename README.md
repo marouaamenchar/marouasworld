@@ -647,8 +647,6 @@ Ik heb geleerd dat een website er visueel goed uit kan zien, maar daardoor niet 
 
 Ik heb verschillende technieken uit dit practicum direct toegepast op mijn eigen website, waaronder een skiplink, focus states, ARIA-labels en toetsenbordnavigatie.
 
-### Bronnen en hulpmiddelen
-
 ## Bronnen en gebruikte technieken
 
 ### HTML en semantiek
