@@ -50,6 +50,14 @@
   --light-pink: #f8dceb;
   --cream: #fff1f8;
 
+  /* Kleuren voor de validatie van mijn guestbook.
+   Hiermee geef ik visuele feedback over de
+   ingevulde gegevens van de bezoeker. */
+  --highlight-invalid: #a32150;
+  --highlight-valid: #356b48;
+  --bg-invalid: #f8dceb;
+  --bg-valid: #e2efdf;
+
   /* Met light-dark() geef ik twee kleuren op.
      De eerste kleur hoort bij light mode,
      de tweede kleur hoort bij dark mode. */
@@ -83,6 +91,11 @@
   box-sizing: border-box;
 }
 
+::selection {
+  background-color: deeppink;
+  color: white;
+}
+
 img {
   max-width: 100%; /* Zorgt ervoor dat afbeeldingen nooit breder worden
      dan hun container. Dit voorkomt horizontaal scrollen
@@ -111,6 +124,22 @@ body {
 
 a {
   color: var(--link-color);
+}
+
+/* Met :focus-visible maak ik zichtbaar welke link
+   de bezoeker met het toetsenbord heeft geselecteerd.
+   De focusrand past zich aan het gekozen thema aan. */
+
+a:focus-visible {
+  outline: 3px solid var(--heading-color);
+  outline-offset: 4px;
+}
+
+/* Binnen mijn lichte vensters gebruik ik een donkere
+   focusrand, zodat deze ook in dark mode zichtbaar blijft. */
+
+main > section a:focus-visible {
+  outline-color: var(--burgundy);
 }
 
 /**************************
@@ -365,6 +394,14 @@ body {
   background-color: var(--pink);
 }
 
+/* Met een focusrand maak ik zichtbaar wanneer
+   mijn playlist met het toetsenbord is geselecteerd. */
+
+.playlist:focus-visible {
+  outline: 3px solid var(--burgundy);
+  outline-offset: 4px;
+}
+
 /**************************
 * MARK: Collections
 **************************/
@@ -531,18 +568,24 @@ figure {
   * Form
   ****************/
 /* Het formulier krijgt de uitstraling van een retrovenster. */
-form {
-  max-width: 30em;
-  background-color: var(--light-pink);
+
+/* Met .guestbook-window beperk ik de formulierstyling
+   tot mijn guestbook. Hierdoor heeft deze CSS geen
+   onbedoelde invloed op mijn andere interactieve onderdelen,
+   zoals de themakiezer en muziekspeler. */
+
+/* Omdat mijn guestbook al in een eigen venster staat,
+   heeft het formulier geen extra achtergrond, rand of schaduw nodig.
+   Hierdoor sluit het formulier beter aan bij mijn andere vensters. */
+
+.guestbook-window form {
+  width: 100%;
   color: var(--burgundy);
-  padding: 1em;
-  border: 3px outset var(--pink);
-  box-shadow: 5px 5px 0 rgb(0 0 0 / 40%);
 }
 
 /* Grid zorgt ervoor dat de tekst en invoervelden
    onder elkaar staan. */
-label {
+.guestbook-window label {
   display: grid;
   gap: 0.25em;
   margin-block-end: 1em;
@@ -550,13 +593,13 @@ label {
 
 /* Bij checkboxes gebruik ik flex zodat de checkbox
    en de tekst naast elkaar staan. */
-label:has(input[type="checkbox"]) {
+.guestbook-window label:has(input[type="checkbox"]) {
   display: flex;
   align-items: baseline;
   gap: 0.5em;
 }
 
-fieldset {
+.guestbook-window fieldset {
   min-width: 0;
   border: 1px solid var(--burgundy);
   padding: 1em;
@@ -564,7 +607,7 @@ fieldset {
   margin-block-end: 1em;
 }
 
-legend {
+.guestbook-window legend {
   background: linear-gradient(to bottom, #a85c83, var(--burgundy));
   color: var(--cream);
   width: 100%;
@@ -572,33 +615,37 @@ legend {
   font-weight: bold;
 }
 
-input,
-textarea,
-button {
+.guestbook-window input,
+.guestbook-window textarea,
+.guestbook-window button {
   font: inherit;
 }
 
-input,
-textarea {
+.guestbook-window input,
+.guestbook-window textarea {
   background-color: var(--cream);
   color: var(--burgundy);
   border: 1px solid var(--burgundy);
   padding: 0.5em;
 }
 
-/* De textarea groeit mee met de hoeveelheid tekst. */
-textarea {
+/* Met field-sizing: content groeit mijn tekstveld mee
+   met de hoeveelheid tekst die de bezoeker invoert.
+
+   Met 4lh geef ik het tekstveld een minimale hoogte
+   van vier tekstregels, zodat mijn guestbook compact blijft. */
+
+.guestbook-window textarea {
   field-sizing: content;
-  min-height: 10lh;
+  min-height: 4lh;
   padding: 1em;
   caret-color: var(--burgundy);
 }
-
-input[type="checkbox"] {
+.guestbook-window input[type="checkbox"] {
   accent-color: var(--burgundy);
 }
 
-button {
+.guestbook-window button {
   width: 100%;
   background-color: var(--burgundy);
   color: var(--cream);
@@ -609,13 +656,13 @@ button {
 /* Hover: feedback wanneer ik met de muis
    over een interactief element beweeg. */
 
-input:hover,
-textarea:hover {
-  border-color: deeppink;
-  background-color: white;
+.guestbook-window input:hover,
+.guestbook-window textarea:hover {
+  border-color: var(--burgundy);
+  background-color: var(--cream);
 }
 
-button:hover {
+.guestbook-window button:hover {
   background-color: var(--pink);
   color: var(--burgundy);
 }
@@ -623,59 +670,82 @@ button:hover {
 /* Focus: maakt duidelijk welk element
    op dit moment geselecteerd is. */
 
-input:focus,
-textarea:focus,
-button:focus {
-  outline: 0.2em solid deeppink;
-  outline-offset: 0.2em;
+.guestbook-window input:focus,
+.guestbook-window textarea:focus,
+.guestbook-window button:focus {
+  outline: 3px solid var(--burgundy);
+  outline-offset: 4px;
 }
 
 /* De knop lijkt ingedrukt wanneer ik erop klik. */
 
-button:active {
+.guestbook-window button:active {
   border-style: inset;
 }
 
 /* Een veld dat nog niet correct is ingevuld. */
-input:invalid,
-textarea:invalid {
+.guestbook-window input:invalid,
+.guestbook-window textarea:invalid {
   border-color: var(--highlight-invalid);
 }
 
 /* Een veld dat correct is ingevuld. */
-input:valid,
-textarea:valid {
+.guestbook-window input:valid,
+.guestbook-window textarea:valid {
   border-color: var(--highlight-valid);
 }
 
 /* De focuskleur verandert afhankelijk van de validatie. */
-input:invalid:focus,
-textarea:invalid:focus {
+.guestbook-window input:invalid:focus,
+.guestbook-window textarea:invalid:focus {
   outline-color: var(--highlight-invalid);
 }
 
-input:valid:focus,
-textarea:valid:focus {
+.guestbook-window input:valid:focus,
+.guestbook-window textarea:valid:focus {
   outline-color: var(--highlight-valid);
 }
 
 /* De hele groep verandert van kleur wanneer
    alle verplichte velden correct zijn ingevuld. */
-fieldset:invalid {
+.guestbook-window fieldset:invalid {
   background-color: var(--bg-invalid);
 }
 
-fieldset:valid {
+.guestbook-window fieldset:valid {
   background-color: var(--bg-valid);
 }
 
 /* Wanneer het hele formulier geldig is,
    verandert de verzendknop van kleur. */
-form:valid button {
+.guestbook-window form:valid button {
   background-color: var(--highlight-valid);
   color: var(--cream);
 }
 
-form:valid button:hover {
+.guestbook-window form:valid button:hover {
   background-color: #285437;
+}
+
+/********************
+   * Skip-link
+********************/
+/* Mijn skiplink blijft buiten beeld totdat
+   een toetsenbordgebruiker deze selecteert. */
+
+.skip {
+  position: absolute;
+  top: -10rem;
+  left: 1rem;
+  background-color: var(--burgundy);
+  color: var(--cream);
+  padding: 0.75rem 1rem;
+  border: 3px outset var(--pink);
+  z-index: 10;
+}
+
+.skip:focus {
+  top: 1rem;
+  outline: 3px solid var(--cream);
+  outline-offset: 3px;
 }
