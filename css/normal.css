@@ -564,6 +564,122 @@ figure {
   margin: 0;
 }
 
+/* Digitaal scherm geïnspireerd op retro mediaspelers */
+.player-display {
+  background-color: #321022;
+  color: #eca8cb;
+  border: 2px inset #a85c83;
+  padding: 1em;
+}
+
+/* Informatie over het huidige nummer */
+.player-display .song-info h3 {
+  color: #fff1f8;
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.player-display .song-info p {
+  color: #eca8cb;
+  margin: 0.25em 0 1em;
+}
+
+/* Plaats de tijden en voortgangsbalk naast elkaar */
+.player-progress {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75em;
+  margin-top: 0.75em;
+}
+
+/* Roze schuifknop voor Safari en Chrome */
+.player-progress input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 18px;
+  background: linear-gradient(#fff1f8, #eca8cb);
+  border: 2px outset #eca8cb;
+  border-radius: 3px;
+}
+
+/* Dezelfde schuifknop voor Firefox */
+.player-progress input::-moz-range-thumb {
+  width: 14px;
+  height: 18px;
+  background: linear-gradient(#fff1f8, #eca8cb);
+  border: 2px outset #eca8cb;
+  border-radius: 3px;
+}
+
+/* Vormgeving en breedte van de voortgangsbalk */
+.player-progress input[type="range"] {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  appearance: none;
+  -webkit-appearance: none;
+  background: #803356;
+  border: 1px solid #eca8cb;
+  border-radius: 2px;
+  height: 8px;
+  cursor: pointer;
+}
+
+/* Voorkom dat de tijdsaanduidingen verspringen */
+.player-progress span {
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+/* Plaats de bedieningsknoppen naast elkaar in het midden */
+.player-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75em;
+  margin-top: 1em;
+}
+
+/* Glanzende knoppen geïnspireerd op oude mediaspelers */
+.player-buttons button {
+  background: linear-gradient(
+    to bottom,
+    #fff1f8 0%,
+    #eca8cb 45%,
+    #d17ba7 46%,
+    #a85c83 100%
+  );
+  color: #5a183b;
+  border: 2px outset #eca8cb;
+  border-radius: 6px;
+  width: 44px;
+  height: 44px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Maak de afspeelknop groter dan de andere knoppen */
+.player-buttons #play {
+  width: 56px;
+  height: 56px;
+  font-size: 1.3rem;
+}
+
+/* Laat de knop ingedrukt lijken tijdens het klikken */
+.player-buttons button:active {
+  border-style: inset;
+}
+
+/* Retro behuizing rondom de muziekspeler */
+.player-controls {
+  background-color: #a85c83;
+  border: 3px outset #eca8cb;
+  padding: 0.75em;
+  max-width: 30rem;
+  margin-inline: auto;
+}
+
 /******************
   * Form
   ****************/

@@ -709,6 +709,24 @@ Ik heb verschillende technieken uit dit practicum direct toegepast op mijn eigen
 - [MDN – Focus visible](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible)
 - [W3Schools – Skiplinks](https://www.w3schools.com/accessibility/accessibility_skip_links.php)
 
+### Muziekspeler en JavaScript
+
+- [MDN – HTML Audio Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/audio)
+- [How to build a music player with HTML, CSS and JavaScript](https://dev.to/themba_sishuba/how-to-build-a-music-player-with-html-css-and-javascript-1me8)
+- [MDN – HTMLMediaElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement)
+- [MDN – CurrentTime](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/currentTime)
+- [MDN – Timeupdate event](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/timeupdate_event)
+- [MDN – Range input](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/range)
+- [Font Awesome](https://fontawesome.com/)
+- [SoundHelix](https://www.soundhelix.com/)
+
+### Typografieopdracht – Cannonball
+
+- [MDN – SVG textPath](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/textPath)
+- [MDN – SVG Paths](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorials/SVG_from_scratch/Paths)
+- [MDN – SVG viewBox](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/viewBox)
+- [MDN – Font variation settings](https://developer.mozilla.org/en-US/docs/Web/CSS/font-variation-settings)
+
 ### Lesmateriaal
 
 - Practicumopdrachten en voorbeelden via DLO.
@@ -742,3 +760,68 @@ Een verbeterpunt voor mezelf is het bijhouden van mijn Learning Log. Ik wil voor
 - Mijn website verder testen op mobiel en desktop.
 - Met mijn docenten bespreken hoe ik mijn guestbook functioneel kan maken.
 - Mijn Learning Log aanvullen met screenshots en practicumlinks.
+
+### Typografieopdracht – Cannonball
+
+**Wat heb ik gedaan?**
+
+Voor deze opdracht heb ik gekozen voor het nummer Cannonball van The Breeders. Ik vond dit een leuk nummer om mee te werken, omdat het ritme en de manier waarop het nummer wordt gezongen veel mogelijkheden bieden om te experimenteren met typografie.
+
+**Schetsen en ontwerpproces**
+
+Ik ben begonnen met het maken van tien schetsen. Hierbij heb ik verschillende lettergroottes, indelingen en vormen uitgeprobeerd. Uiteindelijk heb ik gekozen voor een ontwerp waarbij het refrein het meeste opvalt.
+
+**Digitale uitwerking**
+
+Ik heb mijn ontwerp uitgewerkt met HTML en CSS. Hiervoor heb ik het variable font Seraphs gebruikt. Met dit lettertype kan ik zelf bepalen hoe dik de letters zijn en hoeveel schreven ze hebben.
+
+Ik wilde de tekst van het refrein niet op een rechte lijn plaatsen. Daarom heb ik uitgezocht hoe ik met SVG en textPath de tekst langs gebogen lijnen kon laten lopen. Ook heb ik het woord Cannonball groter gemaakt dan de rest van de tekst.
+
+**Gebruikte technieken**
+
+- Variable fonts en font-variation-settings.
+- SVG, path en textPath.
+- Lettergrootte, letterafstand en regelhoogte.
+- Contrast, herhaling en witruimte.
+- Responsive vormgeving.
+
+**Wat heb ik geleerd?**
+
+Ik heb geleerd dat je ook zonder kleur en afbeeldingen een interessant ontwerp kunt maken. Door verschillende lettergroottes, letterdiktes en plaatsingen uit te proberen, kan dezelfde tekst er heel anders uitzien.
+
+Ik wist hiervoor ook niet hoe ik tekst langs een gebogen lijn kon plaatsen met SVG. Met behulp van verschillende bronnen heb ik uitgezocht hoe dit werkt en het toegepast op mijn eigen ontwerp.
+
+### Muziekspeler
+
+**Wat heb ik gedaan?**
+
+Naar aanleiding van de feedback van mijn docent ben ik verder gegaan met mijn muziekspeler. Ik wilde dat bezoekers niet alleen muziek konden afspelen, maar ook zelf naar het volgende of vorige nummer konden gaan.
+
+Omdat ik nog niet veel ervaring heb met JavaScript, ben ik eerst begonnen met een losse testversie. Met behulp van een online tutorial heb ik stap voor stap verschillende functies toegevoegd en getest.
+
+**Functionaliteiten**
+
+- Muziek afspelen en pauzeren.
+- Naar het volgende of vorige nummer gaan.
+- Automatisch doorgaan naar het volgende nummer.
+- De titel en artiest van het huidige nummer weergeven.
+- De afgespeelde tijd en totale duur weergeven.
+- Met een slider naar een ander moment in het nummer gaan.
+
+**Vormgeving**
+
+Toen de muziekspeler werkte, heb ik deze toegevoegd aan mijn Digital Garden. Ik heb de vormgeving aangepast aan de rest van mijn website. Hierbij heb ik mij laten inspireren door oude muziekspelers en computerinterfaces uit de jaren 2000.
+
+**Problemen en iteraties**
+
+In mijn eerste versie gebruikte ik een zelfgemaakte voortgangsbalk. Deze heb ik vervangen door een range input, zodat de voortgangsbalk ook met het toetsenbord bediend kan worden.
+
+Daarnaast heb ik mijn code opgeschoond en comments toegevoegd, zodat ik later nog weet wat de verschillende functies doen.
+
+**Wat heb ik geleerd?**
+
+Ik begrijp nu beter hoe HTML, CSS en JavaScript samenwerken. Ook heb ik geleerd hoe ik met JavaScript HTML-elementen kan selecteren, functies kan aanroepen en kan reageren op interacties van de gebruiker.
+
+Ik vind JavaScript af en toe nog best lastig. Ik begrijp wat mijn code doet, maar ik zou de volledige muziekspeler nog niet zelfstandig vanaf nul kunnen schrijven. Het hielp mij om iedere functie apart te bouwen en te testen voordat ik verderging.
+
+Op dit moment gebruik ik nog testnummers van SoundHelix.
