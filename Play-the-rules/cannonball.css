@@ -1,0 +1,120 @@
+/* MARK: fonts */
+
+/* Laad het variable font Seraphs lokaal.
+   Met dit lettertype kan ik variëren in letterdikte
+   en de hoeveelheid schreven. */
+@font-face {
+  font-family: "Seraphs";
+  src: url("font/SeraphsVF.woff2") format("woff2");
+  font-weight: 100 200;
+  font-display: swap;
+}
+
+/* MARK: items */
+
+/* Centreer de compositie en beperk de maximale breedte,
+   zodat de songtekst ook op grotere schermen
+   als één geheel leesbaar blijft. */
+body {
+  font-family: "Seraphs", serif;
+  max-width: 30rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+/* MARK: songtekst */
+
+/* Een relatief rustige en speelse opening.
+   De kleinere letters vormen een contrast
+   met het energieke refrein dat hierna komt. */
+.verse {
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+/* Door grotere letters, hoofdletters en een kleinere
+   regelafstand krijgt het refrein meer nadruk en energie. */
+.chorus {
+  font-size: 2.5rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+/* De afsluiting krijgt dunne letters zonder schreven
+   en meer letterafstand om de compositie rustiger
+   te laten eindigen. */
+.outro {
+  font-size: 1rem;
+  line-height: 1.6;
+  letter-spacing: 0.1rem;
+  font-variation-settings:
+    "wght" 100,
+    "SRFS" 0;
+}
+
+/* MARK: gebogen refrein */
+
+/* Het gebogen refrein vormt het visuele middelpunt.
+   Met een hoge letterdikte en meer schreven
+   benadruk ik de uitgesproken energie van het nummer. */
+.highlight {
+  margin: 1.5rem 0;
+  font-variation-settings:
+    "wght" 200,
+    "SRFS" 40;
+}
+
+/* Laat de SVG meeschalen met de beschikbare breedte,
+   terwijl de oorspronkelijke verhoudingen behouden blijven. */
+.highlight svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Het tweede refrein werkt als een visuele echo.
+   Door kleinere, dunnere en lichtere letters te gebruiken
+   ontstaat er herhaling zonder dat het concurreert
+   met het belangrijkste refrein. */
+.echo {
+  font-size: 1.5rem;
+  line-height: 1.05;
+  margin: 0 0 2rem;
+  font-variation-settings:
+    "wght" 130,
+    "SRFS" 40;
+  opacity: 0.65;
+}
+
+/* MARK: header */
+
+/* De titel krijgt de maximale letterdikte en hoeveelheid
+   schreven om het karakter van het nummer te benadrukken. */
+header h1 {
+  font-size: 2rem;
+  margin: 0;
+  letter-spacing: -0.05rem;
+  font-variation-settings:
+    "wght" 200,
+    "SRFS" 60;
+}
+
+/* De artiestennaam is kleiner dan de titel.
+   Met hoofdletters en extra letterafstand creëer ik
+   onderscheid tussen de titel en de artiest. */
+header p {
+  font-size: 0.9rem;
+  margin: 0.3rem 0 2rem;
+  letter-spacing: 0.15rem;
+  text-transform: uppercase;
+}
+
+/* MARK: footer */
+
+/* Een subtiele afsluiting met mijn naam als ontwerper,
+   zonder de aandacht van de songtekst af te leiden. */
+footer {
+  font-size: 0.8rem;
+  margin-top: 2.5rem;
+}

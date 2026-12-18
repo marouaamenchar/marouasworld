@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Cannonball</title>
+    <link rel="stylesheet" href="cannonball.css" />
+    <meta name="copyright" content="Design by Maroua" />
+    <meta name="description" content="A typographic interpretation of Cannonball by The Breeders." />
+    <meta name="keywords" content="Cannonball, The Breeders, typography, design" />
+  </head>
+  <body>
+    <!-- Introductie met de titel en artiest van het nummer -->
+    <header>
+      <h1>Cannonball</h1>
+      <p>The Breeders</p>
+    </header>
+
+    <main>
+      <!-- Een rustige, speelse opening die opbouwt
+           naar het energieke refrein -->
+      <p class="verse">
+        I know you, little libertine<br />
+        I know you're a real cuckoo
+      </p>
+
+      <!-- Het belangrijkste refrein vormt het visuele
+           middelpunt van mijn typografische compositie -->
+      <p class="chorus highlight">
+
+        <!-- Met SVG kan ik tekst langs gebogen lijnen plaatsen.
+             De viewBox zorgt ervoor dat de compositie
+             proportioneel kan meeschalen. -->
+        <svg
+          viewBox="0 0 400 240"
+          role="img"
+          aria-label="Want you, cuckoo, cannonball"
+        >
+
+          <!-- Definieer drie onzichtbare gebogen lijnen.
+               Elke lijn heeft een eigen ID, zodat ik
+               de tekst aan de juiste lijn kan koppelen. -->
+          <defs>
+            <path id="curve1" d="M 80 40 Q 200 100 320 40" />
+            <path id="curve2" d="M 60 80 Q 200 160 340 80" />
+            <path id="curve3" d="M 10 125 Q 200 275 390 125" />
+          </defs>
+
+          <!-- Met textPath volgt de tekst de gebogen lijn.
+               startOffset en text-anchor zorgen samen
+               voor een gecentreerde plaatsing. -->
+          <text text-anchor="middle" font-size="32">
+            <textPath href="#curve1" startOffset="50%">Want you,</textPath>
+          </text>
+
+          <text text-anchor="middle" font-size="38">
+            <textPath href="#curve2" startOffset="50%">Cuckoo</textPath>
+          </text>
+
+          <!-- Cannonball krijgt de grootste letters,
+               omdat dit het belangrijkste woord is. -->
+          <text text-anchor="middle" font-size="48">
+            <textPath href="#curve3" startOffset="50%">Cannonball</textPath>
+          </text>
+        </svg>
+      </p>
+
+      <!-- Herhaling van het refrein als visuele echo -->
+      <p class="chorus echo">
+        Want you,<br />
+        cuckoo<br />
+        cannonball
+      </p>
+
+      <!-- Een rustige afsluiting als contrast
+           met het energieke refrein -->
+      <p class="outro">
+        In the shade, in the shade<br />
+        In the shade, in the shade
+      </p>
+    </main>
+
+    <!-- Vermelding van mijn naam als ontwerper
+         van de typografische interpretatie -->
+    <footer>
+      <p>Visual interpretation by Maroua</p>
+    </footer>
+  </body>
+</html>
